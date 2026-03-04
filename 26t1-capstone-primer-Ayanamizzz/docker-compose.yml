@@ -14,6 +14,7 @@ services:
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
       # 2. Use a named volume for persistent data
       - postgres_data:/var/lib/postgresql/data
+      # :or
 
   backend:
     build: ./backend
